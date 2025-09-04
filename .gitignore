@@ -1,0 +1,9 @@
+# Ignore dataset
+ham10000metadataset/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore large model checkpoints (if you add more later)
+*.ckpt

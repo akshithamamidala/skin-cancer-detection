@@ -1,0 +1,20 @@
+/*{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": []
+}*/
+
+{
+  "python.defaultInterpreterPath": "C:/Users/Akshi/AppData/Local/Programs/Python/Python39/python.exe",
+  "python.analysis.extraPaths": [
+    "C:/Users/Akshi/AppData/Local/Programs/Python/Python39/Lib/site-packages"
+  ],
+  "python-envs.defaultEnvManager": "ms-python.python:system",
+  "python-envs.pythonProjects": [],
+
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingImports": "none"
+  }
+}
+
+
+
